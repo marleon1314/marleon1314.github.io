@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MAQUINAS VIRTUALES</title>
+<link rel="icon" href="7234005.png">
+<style>
+		.container{background-color:silver;
+    width: 1200px;
+    height: 4600px;
+    padding: 0px;
+    margin: auto;
+}
+		body{background:url("body.png");   
+        }
+
+header{background-color:black;
+	color:aliceblue;
+	font-size: 25px;
+    
+}
+		section{
+			width: 1200px;
+			height: 250px;
+			
+		}
+		#texto{
+
+			float: left;
+			margin-left: 20px;
+			margin-top: 25px;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="container">
+        <header>
+			<marquee><h2><div id="titulo">---MÁQUINAS VIRTUALES---</div></h2></marquee>
+        </header>
+        
+
+<center><font size="5px">
+Una máquina virtual es una tecnología que emula sistemas informáticos completos, desde la CPU, la memoria, el almacenamiento, las interfaces de red y el SO.<br><br>
+
+Las máquinas virtuales toman prestados recursos del ordenador físico para generar estos ordenadores virtuales. Por ejemplo, si un ordenador tiene 8 CPUs y 16 GBs de RAM, podemos virtualizar un entorno con 4 CPUs y 8 GBs de RAM, separados del hardware físico. 
+</font><br><br>
+
+<font size="7px">
+¿Cómo funcionan las máquinas virtuales?
+</font><br><br>
+
+<font size="5px">
+Las máquinas virtuales utilizan tecnología de virtualización para crear hardware virtual o la versión virtual de un ordenador en una máquina física. La máquina física en la que se ejecutan las máquinas virtuales se denomina host y las que se ejecutan en ella se denominan invitadas. <br><br>
+
+Cada VM invitada se ejecuta en una partición aislada del host, totalmente separada del resto de las invitadas. Puedes alojar varias máquinas virtuales en una sola máquina host, normalmente un servidor, que se ejecute en una capa de software llamada hipervisor.<br><br>
+
+El hipervisor abstrae los recursos físicos de la máquina host, como la computación, la memoria o el almacenamiento, en un grupo que se puede aprovisionar y asignar de forma dinámica a máquinas virtuales invitadas según sea necesario, lo que proporciona más flexibilidad y aumenta la eficiencia general.
+</font><br><br>
+
+<center><img src="https://www.softzone.es/app/uploads-softzone.es/2021/04/Maquinas-virtuales.jpg?x=500&y=295&quality=80" width="700" height="400"></center><br><br>
+
+<font size="7px">
+Tipos de máquinas virtuales
+</font><br><br>
+
+<font size="5px">
+<h4>• Máquina virtual de proceso:</h4>
+Una máquina virtual de proceso, también denominada máquina virtual de aplicaciones o entorno de ejecución gestionado (MRE), crea un entorno virtual de un SO mientras se ejecuta una aplicación o un proceso único y lo destruye en cuanto sales de ella. Las máquinas virtuales de proceso permiten crear un entorno independiente de la plataforma donde una aplicación o un proceso se puede ejecutar de la misma manera en cualquier plataforma.<br>
+
+<h4>• Máquina virtual de sistema: </h4>
+Una máquina virtual de sistema (a veces denominada "máquina virtual de hardware") simula un sistema operativo completo, permitiendo que varios entornos de sistema operativo se alojen en el mismo equipo. Normalmente, este es el tipo de máquina virtual al que se refieren los usuarios cuando hablan de "máquinas virtuales". Las máquinas virtuales de sistema pueden ejecutar su propio SO y sus propias aplicaciones, y un hipervisor monitoriza y distribuye los recursos de la máquina host física entre las máquinas virtuales de sistema. 
+</font><br><br>
+
+<center><img src="https://salyseo.com/wp-content/uploads/2024/06/th-1.jpeg" width="600" height="400"></center><br><br>
+
+<font size="7px">
+Máquinas virtuales de proceso
+</font><br><br>
+
+<font size="5px">
+Una máquina virtual de proceso es menos ambiciosa que una de sistema. En vez de emular un PC por completo, ejecuta un proceso concreto, como una aplicación, en su entorno de ejecución. Suena algo esotérico, pero lo usas cada vez que ejecutas una aplicación basada en Java o basada en .NET Framework.<br><br>
+
+Esto es de utilidad a la hora de desarrollar aplicaciones para varias plataformas, pues en vez de tener que programar específicamente para cada sistema, el entorno de ejecución (es decir, la máquina virtual) es el que se encarga de lidiar con el sistema operativo.
+</font><br><br>
+
+<center><img src="https://i.blogs.es/675397/vm-de-java/1366_2000.jpg" width="600" height="600"></center><br><br>
+
+<font size="7px">
+Máquinas virtuales de sistema
+</font><br><br>
+
+<font size="5px">
+Una máquina virtual de sistema es aquella que emula a un ordenador completo. En palabras llanas, es un software que puede hacerse pasar por otro dispositivo -como un PC- de tal modo que puedes ejecutar otro sistema operativo en su interior. Tiene su propio disco duro, memoria, tarjeta gráfica y demás componentes de hardware, aunque todos ellos son virtuales.<br><br>
+
+Que sus componentes sean virtuales no quiere decir necesariamente que no existan. Por ejemplo, una máquina virtual puede tener unos recursos reservados de 2 GB de RAM y 20 GB de disco duro, que obviamente salen de algún sitio: del PC donde está instalada la máquina virtual, también llamado a veces el hipervisor, el host o el anfitrión. Otros dispositivos podrían realmente ser inexistentes físicamente, como por ejemplo un CD-ROM que en verdad es el contenido de una imagen ISO en vez de un lector de CD de verdad.
+</font><br><br>
+
+<center><img src="https://i.blogs.es/888d44/vm/1366_2000.jpg" width="600" height="600"></center><br><br>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uiFZUfmFAus?si=EprJcPJfXjoL77IR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<h3><font size="4px">
+FUENTES DE INFORMACIÓN
+</font><br></h3>
+
+<a href>https://salyseo.com/software/maquinas-virtuales-y-programas-virtualizacion/</a><br>
+<a href>https://cloud.google.com/learn/what-is-a-virtual-machine?hl=es</a><br>
+<a href>https://www.datacamp.com/es/blog/what-is-a-virtual-machine</a><br><br>
+
+<form action="index.html" name="datos" method""post">
+<input class="boton" type="submit" value="Regresar">
+</form></center>
+    </div>
+</body>
+</html>
